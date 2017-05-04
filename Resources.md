@@ -1,4 +1,4 @@
-Tools, technologies, references for the project.
+Tools, technologies, other useful stuff.
 
 * [NT Live](http://ntlive.nationaltheatre.org.uk)
 * [Material Design](https://material.io)
