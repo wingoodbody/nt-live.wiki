@@ -17,7 +17,7 @@ Key data dimensions to search/filter on
 User search journeys
 * By location: "What's on near me (or in some other place I'm going)?"
 * By show: "I really want to see this show.  Where/when is it on?"
-* By time: "I'm going to be on vacation the first week in August. Are there any shows on?"
+* By time: "I'm going to be on vacation the first week in August. Are there any shows on (anywhere)?"
 
 Lower level user interactions
 * Set my location
