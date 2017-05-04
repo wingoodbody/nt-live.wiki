@@ -1,6 +1,6 @@
 A redesign of [NT Live](http://ntlive.nationaltheatre.org.uk).
 
-**First Notes**
+**Notes**
 
 Problems with current site
 * Dark theme harder on eyes, cognition
