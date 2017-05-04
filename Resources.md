@@ -1,5 +1,3 @@
-Tools, technologies, other useful stuff.
-
 * [NT Live](http://ntlive.nationaltheatre.org.uk)
 * [Material Design](https://material.io)
 * [Material Design Lite](https://getmdl.io)
