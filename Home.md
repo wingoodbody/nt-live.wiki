@@ -2,12 +2,11 @@ A redesign of [NT Live](http://ntlive.nationaltheatre.org.uk).
 
 **Notes**
 
-Problems with current site
+Problems with current UX
 * Dark theme harder on eyes, cognition
 * Top level info not dense enough
 * [Venues](http://ntlive.nationaltheatre.org.uk/venues) page does not support STATE (in US) - only city
-* Venues page has no map view
-
+* [Venues](http://ntlive.nationaltheatre.org.uk/venues) page has no map view
 
 Key data dimensions to search/filter on
 * WHAT (show)
@@ -22,10 +21,16 @@ User search journeys
 Lower level user interactions
 * Set my location
 * Follow a show/venue
+* Perform a search
+* Save/share a search
+* Buy tickets
 
 Notifications - receive when
-* Venue you follow has new activity
-* Show you follow has new dates
+* City you follow has activity
+* Venue you follow has activity
+* Show you follow has activity
+* Show you have tickets for has activity
+* New shows
 
 Site inspiration
 * Zillow
