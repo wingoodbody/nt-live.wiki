@@ -1,5 +1,37 @@
-A redesign of the search and nav experience on [NT Live](http://ntlive.nationaltheatre.org.uk).
+A redesign of [NT Live](http://ntlive.nationaltheatre.org.uk).
 
-**Random Notes**
+**First Notes**
 
-Problems with current UX
+Problems with current site
+* Dark theme harder on eyes, cognition
+* Top level info not dense enough
+* [Venues](http://ntlive.nationaltheatre.org.uk/venues) page does not support STATE (in US) - only city
+* Venues page has no map view
+
+
+Key data dimensions to search/filter on
+* WHAT (show)
+* WHERE (location - several grains here - both town and venue)
+* WHEN (date and time)
+
+User search journeys
+* By location: "What's on near me (or in some other place I'm going)?"
+* By show: "I really want to see this show.  Where/when is it on?"
+* By time: "I'm going to be on vacation the first week in August. Are there any shows on?"
+
+Lower level user interactions
+* Set my location
+* Follow a show/venue
+
+Notifications - receive when
+* Venue you follow has new activity
+* Show you follow has new dates
+
+Site inspiration
+* Zillow
+* Amazon
+
+
+
+Random ideas
+* Data visualization of shows
