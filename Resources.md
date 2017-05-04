@@ -6,5 +6,5 @@ Tools, technologies, other useful stuff.
 * [Your First Progessive Web App](https://developers.google.com/web/fundamentals/getting-started/codelabs/your-first-pwapp)
 * [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools)
 * [Web Server for Chrome](https://chrome.google.com/webstore/detail/web-server-for-chrome/ofhbbkphhbklhfoeikjpcbhemlocgigb?hl=en)
-* CodePen
-* jsFiddle
+* CodePen [Win](http://codepen.io/wingoodbody)
+* jsFiddle [Win](https://jsfiddle.net/user/wingoodbody/fiddles)
