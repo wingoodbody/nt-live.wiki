@@ -32,9 +32,10 @@ Notifications - receive when
 * Show you have tickets for has activity
 * New shows
 
-Site inspiration
+Inspiration for search and browse
 * Zillow
 * Amazon
+
 
 
 
